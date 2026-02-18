@@ -1,0 +1,7 @@
+{
+  "name": "আলেয়া - Bangla Voice Assistant",
+  "description": "A conversational AI assistant tailored for Bangladesh, speaking natural Bangla with real-time low-latency audio using Gemini 2.5 Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
